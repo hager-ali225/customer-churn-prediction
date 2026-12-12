@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Dataset is not redistributed; download it yourself (see README -> Dataset)
+data/telco_churn.csv
